@@ -1,0 +1,9 @@
+{
+  "software_name": "智点析图像分割提示点生成与实验管理软件",
+  "version": "V1.0",
+  "python_source_files": 14,
+  "source_lines": 2044,
+  "backend_tests": "7 passed (python -m pytest -q)",
+  "original_manual_screenshot_placeholders": 50,
+  "original_source_cover_claimed_lines": 2501
+}
